@@ -1,0 +1,25 @@
+{
+  "name": "readme-roast-fixer",
+  "version": "0.1.0",
+  "description": "A fast CLI that audits a README and generates a cleaner, more useful replacement draft.",
+  "type": "module",
+  "bin": {
+    "readme-roast": "./bin/readme-roast.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node ./bin/readme-roast.js"
+  },
+  "keywords": [
+    "readme",
+    "cli",
+    "audit",
+    "github",
+    "documentation"
+  ],
+  "author": "Dan Urbanek",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
